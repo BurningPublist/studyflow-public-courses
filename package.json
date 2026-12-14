@@ -1,0 +1,11 @@
+{
+  "name": "studyflow-cloudflare-sync",
+  "private": true,
+  "scripts": {
+    "build": "esbuild web/cloud-sync.js --bundle --format=iife --global-name=StudySync --outfile=web/sync.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
