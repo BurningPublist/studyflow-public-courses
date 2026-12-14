@@ -1,0 +1,15 @@
+.number-grid button.wrong:not(.current) {
+  background: var(--rose);
+  border-color: #efc8bd;
+  color: var(--red);
+}
+
+.number-grid button.wrong.current {
+  box-shadow: 0 0 0 2px var(--red);
+}
+
+.answer-box small.wrong-status {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--red);
+}

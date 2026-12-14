@@ -1,0 +1,3363 @@
+{
+  "courses": [
+    {
+      "id": "literature-search",
+      "name": "文献检索"
+    },
+    {
+      "id": "precision-medicine",
+      "name": "精准医学",
+      "note": "根据课程考点整理的问答卡；定义和分类若与教师课件表述不同，以课件为准。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "literature-1",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "下列哪些选项是主题词“中草药”的副主题词（ ）",
+      "options": [
+        "供应和分配",
+        "投药和剂量",
+        "生产和制备",
+        "分离和提纯"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 1,
+      "order": 1,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-2",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在SinoMed中采用 主题检索：FK506副作用/毒性/中毒方面的文献，要求 主题词加权扩展检索。检出文献（ ）篇。 【选择中国生物医学文献数据库】",
+      "options": [
+        "小于1000篇",
+        "1500篇以下",
+        "2000-3000篇",
+        "3000篇以上"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 2,
+      "order": 2,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-3",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在中国生物医学文献数据库中使用分类检索途径检索小儿病毒性肺炎并发症(扩展检索)的相关文献有（ ）篇。",
+      "options": [
+        "586",
+        "39",
+        "258",
+        "789"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 3,
+      "order": 3,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-4",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "查找2025年发表在《 中华外科杂志 》上的所有综述文献有（ ）篇，其中，循证文献有（ ）篇。",
+      "options": [
+        "19；6",
+        "15；2",
+        "22；6",
+        "21；6"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 4,
+      "order": 4,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-5",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在SinoMed中检索《中华口腔正畸学杂志》上的文献，检索式为（ ）？检出文献有（ ）篇。",
+      "options": [
+        "中华口腔正畸学杂志[期刊]；1000篇上",
+        "中华口腔正畸学杂志[刊名]；1000篇以下",
+        "中华口腔正畸学杂志[JN]；1000篇以下",
+        "中华口腔正畸学杂志[期刊]；500篇以下"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 5,
+      "order": 5,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-6",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "贵州医科大学的师生在2025年发表在中华医学会期刊上的文章有（）篇.",
+      "options": [
+        "1158",
+        "111",
+        "578",
+        "1576"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 6,
+      "order": 6,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-7",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "主题词结合限制检索（要求不加权、扩展检索），在西文生物医学文献数据库中检索2020-2025年发表的65岁以上老年人糖尿病护理方面的英文文献有（ ）篇；其中，SCI收录（ ）篇。",
+      "options": [
+        "156；15",
+        "213；56",
+        "189；18",
+        "57；0"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 7,
+      "order": 7,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-8",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在中国生物医学文献数据库中请分别用高级检索中的关键词途径（选中智能检索）和主题途径（非高级检索中的主题词，使用不加权扩展检索）查找“乳腺癌的影像诊断和放射疗法”方面的文献。分别有（ ）（ ）篇。",
+      "options": [
+        "78；12",
+        "5；15",
+        "145；58",
+        "0；39"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 8,
+      "order": 8,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-9",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在关键词字段中（使用默认智能扩展）查找有关“溶血性贫血”的文献，在中国生物医学文献数据库中的检索过程正确的是（ ）。",
+      "options": [
+        "(\"溶血性贫血\"[关键词] OR \"Hemolytic Anemia\"[关键词] OR \"微血管病性溶血性贫血\"[关键词] OR \"后天性溶血性贫血\"[关键词] OR \"微血管病性贫血\"[关键词])",
+        "(\"溶血性贫血\"[关键词] OR \"微血管病性溶血性贫血\"[关键词] )",
+        "(\"溶血性贫血\"[全部字段] OR \"微血管病性溶血性贫血\"[全部字段] OR \"后天性溶血性贫血\"[全部字段] OR \"贫血， 溶血性\"[主题词])",
+        "(\"溶血性贫血\"[关键词])"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 9,
+      "order": 9,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-10",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "使用 SinoMed 主题检索途径 检索 “卡介苗接种预防结核”的文献，最优检索策略为（ ）。此题中涉及多个主题词，需要分步骤检索每个主题词，然后在检索历史区执行布尔逻辑检索。 此题中应选择的布尔逻辑运算符为（ ）",
+      "options": [
+        "卡介苗/治疗应用；结核/预防与控制；AND",
+        "卡介苗预防；结核;AND",
+        "卡介苗/预防；结核/治疗;OR",
+        "卡介苗 ； 预防 ； 结核;AND"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 10,
+      "order": 10,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-11",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "用分类途径检索人畜共患病的分类号是（ ）。",
+      "options": [
+        "R679",
+        "R278",
+        "R579",
+        "R539"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第三章 · 文摘型数据库 · SinoMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--SinoMed数据库练习题.csv",
+      "rowNumber": 11,
+      "order": 11,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-12",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI出版物中查找期刊，刊名中包含有“口腔”的出版物有多少种？是否有SCI期刊？",
+      "options": [
+        "24，有",
+        "32，无",
+        "24，无",
+        "32，有"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 1,
+      "order": 12,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-13",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在维普期刊全文数据库中检索2020年以来，作者单位为“北京协和医院”且发表在CSCD期刊上的文献，有（）篇。",
+      "options": [
+        "6000-7000篇",
+        "7000余篇",
+        "5000-6000篇",
+        "5000篇以下"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 2,
+      "order": 13,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-14",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "万方数据库中检索中华医学会举办的题名或关键词中包含“人工智能”，不包含会议名称为“中华医学会第二十四次全国医学信息学术会议”的会议论文，检索结果共有多少篇？（ ）",
+      "options": [
+        "83",
+        "368",
+        "157",
+        "253"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 3,
+      "order": 14,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-15",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "检索甲型、乙型肝炎的联合疫苗的相关文献，最佳检索式为（ ）。",
+      "options": [
+        "甲型肝炎 AND 乙型肝炎 AND 联合疫苗",
+        "甲型 OR 乙型 AND 肝炎 AND 联合疫苗",
+        "（甲型肝炎 OR 甲肝）AND（乙型肝炎 OR 乙肝）AND 联合疫苗",
+        "甲型、乙型肝炎 联合疫苗"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 4,
+      "order": 15,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-16",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在万方中检索题名含“ChatGPT/大模型/生成式人工智能”，主题含“医学教育”，排除题名“征稿/新闻/述评”，发表时间为2023年至今的期刊论文有____篇。",
+      "options": [
+        "200-300",
+        "700-800",
+        "600-700",
+        "400-500"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 5,
+      "order": 16,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-17",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "万方数据库收录的我校(贵州医科大学/贵阳医学院)学位论文的时间跨度为？",
+      "options": [
+        "1983-2024",
+        "1988-2023",
+        "1981-2023",
+        "1988-2025"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 6,
+      "order": 17,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-18",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在维普中文期刊服务平台用检索式检索南方医科大学的作者发表在《中国病理生理杂志》上但是关键词中没有出现病理生理学的论文。检索式为：（ ）",
+      "options": [
+        "S=南方医科大学 AND J=中国病理生理杂志 AND K= 病理生理学",
+        "S=南方医科大学 NOT J=中国病理生理杂志 NOT K= 病理生理学",
+        "S=南方医科大学 AND J=中国病理生理杂志 NOT K= 病理生理学",
+        "AF=南方医科大学 AND JN=中国病理生理杂志 NOT KY= 病理生理学"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 7,
+      "order": 18,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-19",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在维普中文期刊服务平台检索2023年在《中国糖尿病杂志》上被引频次最高的文献分类号是（）。",
+      "options": [
+        "R794.7",
+        "R277.2",
+        "R587.2",
+        "R535.6"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 8,
+      "order": 19,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-20",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在维普期刊全文数据库中检索2021-2024年期间，题名或关键词中含有肺癌早期筛查的文献，并按被引次数从高到低排序，排在第一位的是（）。",
+      "options": [
+        "低剂量胸部CT在肺结节及早期肺癌筛查中的应用",
+        "低剂量胸部CT筛查早期肺癌的临床应用研究",
+        "郑州市肺癌早期筛查检出肺结节临床特征及影响因素分析",
+        "低剂量螺旋CT联合7种肺癌自身抗体检测对早期肺癌的筛查价值"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 9,
+      "order": 20,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-21",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "根据参考文献提供的线索，我们可以找到更多的文献。这种检索文献的方法属于（ ）。",
+      "options": [
+        "抽查法",
+        "顺查法",
+        "追溯法",
+        "倒查法"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 10,
+      "order": 21,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-22",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "维普中文期刊服务平台 收录的 妇产科学 期刊中被2023版北大核心期刊收录的有 （ ）种。",
+      "options": [
+        "21",
+        "6",
+        "12",
+        "16"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 11,
+      "order": 22,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-23",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI数据库中检索中国医学科学院北京协和医院的张抒扬发表的罕见病治疗的有关文献。检索式为：（）",
+      "options": [
+        "作者单位 % '中国医学科学院北京协和医院' AND 作者 = '张抒扬' AND 篇关摘% '罕见病' AND 篇关摘% '治疗'",
+        "S=中国医学科学院北京协和医院= AND A== 张抒扬 AND M=(罕见病 AND治疗)",
+        "AD % '中国医学科学院北京协和医院' AND AU = '张抒扬' AND TI% '罕见病' AND TI % '治疗'",
+        "AF% '中国医学科学院北京协和医院' AND AU= '张抒扬' AND TKA% '罕见病' AND TKA % '治疗'"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 12,
+      "order": 23,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-24",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI数据库中查找贵州医科大学（贵阳医学院）作为第一作者单位发表了多少篇期刊论文？",
+      "options": [
+        "10000-20000篇",
+        "3万篇以上",
+        "10000篇以下",
+        "20000-30000篇"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 13,
+      "order": 24,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-25",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于用万方数据库获取文献，下列说法不正确的是（ ）",
+      "options": [
+        "万方数据库不能检索标准文献",
+        "在万方数据库中获取学位论文需要权限，如果学校购买了权限，不仅可以在线阅读，还可以下载全文",
+        "万方数据库可以检索地方志",
+        "万方数据库能检索中华医学系列期刊上的文献"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 14,
+      "order": 25,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-26",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI数据库中查找2023年以来标题包含“人工智能”且关键词含“医学影像”的期刊论文有（ ）篇。",
+      "options": [
+        "100-200篇",
+        "300篇以上",
+        "50篇以下",
+        "50-100篇"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 15,
+      "order": 26,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-27",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在万方中检索 杨立新 杜丽川等发表在中华内科杂志上的文献《四种评分标准对高脂血症性急性胰腺炎病情和预后的评估作用 》出自该刊某年某期（）.",
+      "options": [
+        "2016年9期",
+        "2017年9期",
+        "2015年7期",
+        "2018年9期"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 16,
+      "order": 27,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-28",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在万方中用于精确定位一篇文献的最佳字段是（ ）。",
+      "options": [
+        "刊名",
+        "DOI",
+        "关键词",
+        "题名"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 17,
+      "order": 28,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-29",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "评价检索式查准率低，首先应：（ ）。",
+      "options": [
+        "在全文中检索",
+        "收紧字段/增加AND",
+        "使用截词检索",
+        "同义词扩展检索"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 18,
+      "order": 29,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-30",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI数据库中检索钟南山 2020 年以来以“通讯作者”身份在《中华医学杂志》发表几篇论文？",
+      "options": [
+        "5篇以下",
+        "6-10篇",
+        "15篇以上",
+        "11-15篇"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 19,
+      "order": 30,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-31",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在CNKI数据库中检索“针灸”治疗“失眠”，排除“抑郁症”相关的文献。检索式为（ ）",
+      "options": [
+        "TKA % '针灸' AND TKA % '失眠' NOT TKA % '抑郁症'",
+        "TI% '针灸' AND TI = '失眠' NOT TI% '抑郁症'",
+        "针灸 AND 失眠 AND 抑郁症",
+        "TI=针灸 AND TA=失眠 AND TW=抑郁症"
+      ],
+      "answerIndices": [
+        0,
+        1
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 20,
+      "order": 31,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-32",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在CNKI数据库中检索PD-1抑制剂治疗肺癌的相关文献，检索词“PD-1抑制剂”可以使用的关键词有（）。",
+      "options": [
+        "PD-1",
+        "PD-1抑制剂",
+        "程序性细胞死亡蛋白-1",
+        "PD1"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 21,
+      "order": 32,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-33",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在中国知网平台上，以下哪种检索方式可以选择“更新时间\"?（）",
+      "options": [
+        "作者发文检索",
+        "高级检索",
+        "专业检索",
+        "句子检索"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 22,
+      "order": 33,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-34",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在维普数据库中检索慢性阻塞性肺疾病的同义词，有（）。",
+      "options": [
+        "慢阻肺疾病",
+        "慢阻肺",
+        "慢性阻塞性肺气肿",
+        "慢性阻塞性肺"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 23,
+      "order": 34,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-35",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "在CNKI专业检索中，检索式TI='针灸' AND AB='系统评价' NOT AB='综述'的含义是：题名包含“针灸”且摘要包含“系统评价”且摘要不包含“综述”。（",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 24,
+      "order": 35,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-36",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "在CNKI“作者单位”这个检索字段下，精确匹配指的是完全一致，但有可能会漏掉一些结果，一般选择模糊匹配。模糊匹配指的是包含关系，也就是只要包含输入的检索词就符合要求。（ ）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 25,
+      "order": 36,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-37",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "我们之所以能够在CNKI等数据库中按照篇名、作者、作者单位、关键词等检索字段查找文献，是因为这些检索系统在之前的信息存储过程中对文献的这些字段进行了标引、著录。（ ）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 26,
+      "order": 37,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-38",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "CNKI“在结果中检索”的作用与逻辑与一样。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第四章 · 中文全文数据库",
+      "sectionId": "literature-search::第四章 中文全文数据库练习题.csv",
+      "sourceFile": "第四章 中文全文数据库练习题.csv",
+      "rowNumber": 27,
+      "order": 38,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-39",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "hypertensi*的意思是（ ）",
+      "options": [
+        "检索含字符hypertensi？的文献",
+        "检索含字符hypertensi的文献",
+        "检索含字符hypertension的文献",
+        "检索含字符hypert的文献"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 1,
+      "order": 39,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-40",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "检索期刊 British journal of clinical pharmacology 近5年发表的关于Aspirin(标题/摘要字段）的综述文章有（ ）篇。",
+      "options": [
+        "10篇以下",
+        "51-100篇",
+        "100篇以上",
+        "50篇以上"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 2,
+      "order": 40,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-41",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在 pubmed 中找到《 Cryotherapy for the Treatment of Chronic Rhinitis: A Qualitative Systematic Review 》这篇文献。请问这篇文献的 PMID 和 DOI 分别是什么？（ ）",
+      "options": [
+        "PMID: 30229409 DOI: 10.1177/1945892418800879D.",
+        "PMID: 30229670 DOI: 10.1177/1945892418800879",
+        "PMID: 30229583 DOI: 10.1177/1945892418805376",
+        "PMID: 30229789 DOI: 10.1177/1945892418800376"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 3,
+      "order": 41,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-42",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在pubmed中检索题目中含有青霉素（penicillin）的2021-2023年英文综述文献有（ ）篇。",
+      "options": [
+        "55",
+        "476",
+        "510",
+        "789"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 4,
+      "order": 42,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-43",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在pubmed中检索由Tian H.撰写刊登在《自然》杂志上的2024年第626卷第7998期的文章题 目是（ ）。",
+      "options": [
+        "Acceleration of radiative recombination for efficient perovskite LEDs.",
+        "Lithocholic acid binds TULP3 to activate sirtuins and AMPK to slow down ageing",
+        "Global net climate effects of anthropogenic reactive nitrogen.",
+        "7-Dehydrocholesterol dictates ferroptosis sensitivity"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 5,
+      "order": 43,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-44",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "应用PubMed的哪一栏目可查阅先前输入的检索策略（ ）。",
+      "options": [
+        "Preview/Index",
+        "History and Search Details",
+        "Limits",
+        "Clipboard"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 6,
+      "order": 44,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-45",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "德国科学家哈拉尔德·楚尔·豪森（Harald zur Hausen）因发现导致宫颈癌的HPV（人乳头状瘤病毒）而获得了2008年诺贝尔生理学或医学奖。请利用PubMed回答该作者2008年是否发表了有关HPV的文章？如有，请写出该文的出处。",
+      "options": [
+        "无",
+        "有；HPV vaccines: what remains to be done? Interview by Lauren Constable.",
+        "有；Cancers in Humans: A Lifelong Search for Contributions of Infectious Agents， Autobiographic Notes",
+        "有；Papillomaviruses and cancer: from basic studies to clinical application."
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 7,
+      "order": 45,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-46",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "请用主题词途径检索肺癌(lung cancer)诊断(diagnosis)和治疗(therapy)方面的文献有（ ）篇。",
+      "options": [
+        "20000篇以上",
+        "10000-15000篇",
+        "15000-20000篇",
+        "10000篇以下"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "第三章 · 文摘型数据库 · PubMed",
+      "sectionId": "literature-search::第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "sourceFile": "第三章 文摘型数据库--Pubmed数据库练习题.csv",
+      "rowNumber": 8,
+      "order": 46,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-47",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "医学文献检索的核心目的是( )。",
+      "options": [
+        "整理文献",
+        "快速获取所需信息",
+        "学术论文写作",
+        "保存文献"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 1,
+      "order": 47,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-48",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "以下属于三次文献的是( )。",
+      "options": [
+        "期刊论文",
+        "百科全书",
+        "专利说明书",
+        "目录"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 2,
+      "order": 48,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-49",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "以下关于信息的描述，错误的是( )。",
+      "options": [
+        "信息是客观事物的运动状态和特征的反映",
+        "信息是客观的",
+        "信息是无形的，不断变化发展的",
+        "信息的存储形式有多种"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 3,
+      "order": 49,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-50",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在PubMed中，以下哪种方法能提高查全率( )。",
+      "options": [
+        "使用逻辑“AND”",
+        "使用截词符“*”",
+        "限定“篇名”字段",
+        "使用下位词"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 4,
+      "order": 50,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-51",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "中国知网(CNKI)的检索方式不包括( )。",
+      "options": [
+        "专业检索",
+        "图片检索",
+        "作者发文检索",
+        "句子检索"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 5,
+      "order": 51,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-52",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "检索策略中“用OR连接检索词”的作用是( )。",
+      "options": [
+        "缩小检索范围",
+        "扩大检索范围",
+        "精确匹配词组",
+        "排除无关词"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 6,
+      "order": 52,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-53",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CBM数据库中，检索“肝炎的治疗”最准确的策略是( )。",
+      "options": [
+        "肝炎 AND 治疗",
+        "肝炎/治疗",
+        "肝炎/药物疗法",
+        "肝炎/并发症"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 7,
+      "order": 53,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-54",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "以下属于零次文献的是( )。",
+      "options": [
+        "期刊论文",
+        "会议记录",
+        "专利说明书",
+        "电子邮件"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 8,
+      "order": 54,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-55",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "《中国图书馆分类法》中，医药卫生类的类目代码是( )。",
+      "options": [
+        "R",
+        "Q",
+        "T",
+        "S"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 9,
+      "order": 55,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-56",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在搜索引擎中，查找“执业医师考试模拟题”的Word文档，正确的检索式是( )。",
+      "options": [
+        "执业医师考试模拟题",
+        "执业医师考试模拟题 filetype:doc",
+        "intitle:执业医师考试模拟题",
+        "执业医师考试模拟题 AND 文档"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 10,
+      "order": 56,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-57",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "以下数据库中，以医学文献为主的是( )。",
+      "options": [
+        "Web of Science",
+        "PubMed",
+        "中国知网",
+        "维普资讯"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 11,
+      "order": 57,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-58",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CBMdisc中，二次检索相当于哪种逻辑运算( )。",
+      "options": [
+        "AND",
+        "OR",
+        "NOT",
+        "IN"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 12,
+      "order": 58,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-59",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "PubMed的默认检索途径是( )。",
+      "options": [
+        "基本检索",
+        "高级检索",
+        "期刊检索",
+        "临床查询"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 13,
+      "order": 59,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-60",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "以下哪种检索语言是规范化语言( )。",
+      "options": [
+        "关键词",
+        "主题词",
+        "分类号",
+        "同义词"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 14,
+      "order": 60,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-61",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "从文献内部特征进行检索的途径是( )。",
+      "options": [
+        "分类途径",
+        "号码途径",
+        "作者途径",
+        "刊名途径"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 15,
+      "order": 61,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-62",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "文献检索中，查全率与查准率的关系是( )。",
+      "options": [
+        "正相关",
+        "负相关",
+        "无关",
+        "随机波动"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 16,
+      "order": 62,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-63",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "中国生物医学文献数据库(CBM)的分类标引基于( )。",
+      "options": [
+        "MeSH",
+        "中国图书馆分类法",
+        "杜威十进制分类法",
+        "国际标准分类法"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 17,
+      "order": 63,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-64",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "以下属于二次文献的是( )。",
+      "options": [
+        "述评",
+        "研究报告",
+        "索引",
+        "专著"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 18,
+      "order": 64,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-65",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "检索文献数据库时，不能扩大检索范围的方法是( )。",
+      "options": [
+        "主题词加权",
+        "用OR逻辑运算符",
+        "用主题词扩展",
+        "采用截词"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 19,
+      "order": 65,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-66",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "下列属于文献外部特征的是( )。",
+      "options": [
+        "分类号",
+        "主题词",
+        "出版年份",
+        "摘要"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 20,
+      "order": 66,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-67",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "下列属于一次文献的是( )。",
+      "options": [
+        "期刊论文",
+        "目录",
+        "综述",
+        "文摘"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 21,
+      "order": 67,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-68",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于综述的说法错误的是( )。",
+      "options": [
+        "综述是综合性叙述特定问题的文章",
+        "综述的目的是建立新知识",
+        "综述从大量文献中摘取情报",
+        "综述属于三次文献"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 22,
+      "order": 68,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-69",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "计算机文献检索中，文献特征对应数据库中的( )。",
+      "options": [
+        "一条记录",
+        "一篇文献",
+        "一个字段",
+        "一个文档"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 23,
+      "order": 69,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-70",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "专利文献的必要信息不包括( )。",
+      "options": [
+        "专利号",
+        "发明人",
+        "期刊名称",
+        "申请日"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 24,
+      "order": 70,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-71",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在PubMed中，“自动词语匹配”功能转换的词典不包括( )。",
+      "options": [
+        "MeSH转换表",
+        "期刊转换表",
+        "作者转换表",
+        "短语转换表"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 25,
+      "order": 71,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-72",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "NCBI的全称是( )。",
+      "options": [
+        "美国国立图书馆",
+        "美国国家生物技术信息中心",
+        "美国医学文献分析与检索系统",
+        "国际标准组织"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 26,
+      "order": 72,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-73",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "截词符“*”的作用是( )。",
+      "options": [
+        "代替一个字符",
+        "匹配任意字符序列",
+        "限定检索范围",
+        "强制词组检索"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 27,
+      "order": 73,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-74",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于专利文献的说法正确的是( )。",
+      "options": [
+        "属于三次文献",
+        "包含技术细节和权利要求",
+        "无法通过数据库检索",
+        "仅包含发明专利"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 28,
+      "order": 74,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-75",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "下列属于受控检索语言的是( )。",
+      "options": [
+        "关键词",
+        "自由词",
+        "MeSH词",
+        "自然语言"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 29,
+      "order": 75,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-76",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "文献数据库中的“文档”指( )。",
+      "options": [
+        "单篇文献",
+        "字段集合",
+        "逻辑检索式",
+        "独立的数据子库"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 30,
+      "order": 76,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-77",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于信息素养的描述，错误的是( )。",
+      "options": [
+        "包括信息获取能力",
+        "强调信息客观性判断",
+        "仅适用于学术场景",
+        "需要评价信息质量"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 31,
+      "order": 77,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-78",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "检索式“A AND B”的含义是( )。",
+      "options": [
+        "包含A或",
+        "的文献B. 同时包含A和B的文献",
+        "包含A但不包含B的文献",
+        "包含B但不包含A的文献"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 32,
+      "order": 78,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-79",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI中检索“基因编辑技术”时，选择“CRISPR”作为关键词而非“基因编辑”，可能影响( )。",
+      "options": [
+        "查全率",
+        "查准率",
+        "检索速度",
+        "文献语言"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 33,
+      "order": 79,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-80",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在检索策略中，使用“NOT”运算符可能导致的问题是( )。‌",
+      "options": [
+        "扩大检索范围",
+        "提高查全率",
+        "漏检相关文献",
+        "降低检索速度"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 34,
+      "order": 80,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-81",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在PubMed中，检索式“2023:2024 [DP]”表示( )。",
+      "options": [
+        "2023年至2024年发表的文献",
+        "2023年1月至2024年1月的文献",
+        "第2023卷至2024卷的期刊文献",
+        "2023年更新的文献"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 35,
+      "order": 81,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-82",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在PubMed中，字段标识符“[MAJR]”表示( )。",
+      "options": [
+        "主要主题词",
+        "次要主题词",
+        "文献类型",
+        "出版国别"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 36,
+      "order": 82,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-83",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于“参考文献管理软件”的功能，错误的是( )。‌",
+      "options": [
+        "自动生成参考文献格式",
+        "支持PDF文件管理",
+        "直接修改数据库中的文献记录",
+        "与Word等文字处理器集成"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 37,
+      "order": 83,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-84",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于“布尔逻辑运算符”的优先级，正确的是( )。",
+      "options": [
+        "OR > AND > NOT",
+        "NOT > AND > OR",
+        "AND > OR > NOT",
+        "优先级相同，按顺序执行"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 38,
+      "order": 84,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-85",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在PubMed中，检索式“review [PT] AND cancer”的作用是( )。‌",
+      "options": [
+        "检索癌症相关的综述文献",
+        "检索癌症相关的临床试验",
+        "检索标题包含“review”和“cancer”的文献",
+        "排除非英文文献"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 39,
+      "order": 85,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-86",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于“DOI”(数字对象唯一标识符)的说法，正确的是( )。‌",
+      "options": [
+        "由期刊名称和卷期号组成",
+        "用于永久标识电子文献",
+        "仅适用于开放获取文献",
+        "不可通过Crossref查询"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 40,
+      "order": 86,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-87",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "关于“查准率”(Precision)的描述，正确的是( )。‌",
+      "options": [
+        "检索出的相关文献量占总相关文献量的比例",
+        "检索出的相关文献量占检出文献总量的比例",
+        "与检索策略的敏感性无关",
+        "查准率高则查全率一定高"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 41,
+      "order": 87,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-88",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在PubMed中检索时，使用字段标识符“[TIAB]”表示检索范围是( )。",
+      "options": [
+        "标题和摘要",
+        "标题和作者",
+        "主题词和摘要",
+        "期刊名和出版年"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 42,
+      "order": 88,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-89",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "维普中文期刊服务平台中，用于扩展同义词的功能是( )。",
+      "options": [
+        "主题词表",
+        "分类号检索",
+        "同名作者",
+        "同义词扩展"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 43,
+      "order": 89,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-90",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在维普中文期刊服务平台中，通过“分类号”检索“R5 内科学”文献属于哪种检索途径( )。",
+      "options": [
+        "主题检索",
+        "分类检索",
+        "作者检索",
+        "机构检索"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 44,
+      "order": 90,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-91",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI中，“被引次数”排序功能主要用于评价文献的( )。",
+      "options": [
+        "新颖性",
+        "学术影响力",
+        "可读性",
+        "出版质量"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 45,
+      "order": 91,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-92",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "维普中文期刊服务平台中，检索式“T=肺癌 AND K=靶向治疗”表示( )。",
+      "options": [
+        "题名包含“肺癌”或关键词包含“靶向治疗”",
+        "题名包含“肺癌”且关键词包含“靶向治疗”",
+        "题名包含“肺癌”但不包含“靶向治疗”",
+        "关键词包含“靶向治疗”但题名不包含“肺癌”"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 46,
+      "order": 92,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-93",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "万方数据库中，“核心期刊”筛选功能位于( )。",
+      "options": [
+        "检索结果页面的左侧导航栏",
+        "高级检索的文献类型限定",
+        "检索历史管理界面",
+        "文献导出设置"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 47,
+      "order": 93,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-94",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "CNKI的“知网节”功能可显示( )。",
+      "options": [
+        "文献的参考文献和引证文献",
+        "作者的其他论文",
+        "期刊的影响因子",
+        "文献的下载次数"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 48,
+      "order": 94,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-95",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "维普中文期刊服务平台的“期刊导航”功能不支持以下哪种分类方式( )。",
+      "options": [
+        "学科分类",
+        "核心期刊",
+        "出版地区",
+        "文献被引频次"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 49,
+      "order": 95,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-96",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "万方的“跨库检索”不包括以下哪个子库( )。",
+      "options": [
+        "学术期刊",
+        "学位论文",
+        "专利技术",
+        "报纸全文"
+      ],
+      "answerIndices": [
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 50,
+      "order": 96,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-97",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在万方中，限定检索“近5年”文献应调整哪个字段( )。",
+      "options": [
+        "关键词",
+        "发表时间",
+        "文献类型",
+        "语种"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 51,
+      "order": 97,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-98",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "CNKI和万方数据库检索结果页中的“结果中检索”相当于逻辑运算符( )。",
+      "options": [
+        "AND",
+        "OR",
+        "NOT",
+        "NEAR"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 52,
+      "order": 98,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-99",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI中，通过“篇关摘”字段检索“阿尔茨海默病”会同时匹配( )。",
+      "options": [
+        "标题、关键词、摘要",
+        "作者、机构、参考文献",
+        "期刊名称、出版年份、关键词",
+        "基金项目、DOI号、题名"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 53,
+      "order": 99,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-100",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在CNKI中，限定检索“作者单位”为“贵州医科大学”时，应使用的字段标识符是( )。‌",
+      "options": [
+        "AU",
+        "AF",
+        "AD",
+        "TI"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 54,
+      "order": 100,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-101",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在万方中检索“标题包含‘肺癌’且关键词包含‘基因突变’”的文献，正确的逻辑运算符是( )。",
+      "options": [
+        "肺癌 OR 基因突变",
+        "肺癌 AND 基因突变",
+        "肺癌 NOT 基因突变",
+        "肺癌 NEAR 基因突变"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 55,
+      "order": 101,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-102",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "CNKI的“专业检索”中，检索字段“FT”代表的含义是( )。‌",
+      "options": [
+        "题名",
+        "关键词",
+        "全文",
+        "作者单位"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 56,
+      "order": 102,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-103",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "大为专利指数(DPI)评估的指标不包括( )。‌",
+      "options": [
+        "专利被引证数",
+        "专利存活期",
+        "专利申请地区数量",
+        "专利许可次数"
+      ],
+      "answerIndices": [
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 57,
+      "order": 103,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-104",
+      "courseId": "literature-search",
+      "kind": "single",
+      "stem": "在Web of Science中，用于追踪某文献被引用情况的工具是( )。",
+      "options": [
+        "引文报告",
+        "分析检索结果",
+        "创建定题服务",
+        "期刊影响因子查询"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 58,
+      "order": 104,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-105",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "知识的特点有哪些?",
+      "options": [
+        "规律性",
+        "实践性",
+        "渗透性",
+        "继承性",
+        "信息性试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 59,
+      "order": 105,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-106",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "以下属于二次文献的有( )。",
+      "options": [
+        "目录",
+        "文摘",
+        "专利说明书",
+        "综述",
+        "索引试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 60,
+      "order": 106,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-107",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "下列属于三次文献的是( )。",
+      "options": [
+        "综述",
+        "百科全书",
+        "文摘",
+        "手册",
+        "会议论文试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 61,
+      "order": 107,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-108",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "以下属于特种文献的是( )。",
+      "options": [
+        "期刊论文",
+        "科技报告",
+        "会议论文",
+        "手册",
+        "教科书试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 62,
+      "order": 108,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-109",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "以下属于文献外部特征的是( )。‌",
+      "options": [
+        "标题",
+        "作者",
+        "出版年份",
+        "关键词",
+        "分类号试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 63,
+      "order": 109,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-110",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "下列关于截词检索的表述中确的是( )。",
+      "options": [
+        "截词检索是利用检索词的词干或不完整的词形进行检索",
+        "按截断的字符数不同，分为有限截词和无限截词",
+        "“*”表示无限截词，表示一串字符",
+        "“?”表示有限截词，比如检索color或colour的文献，可以用colo?r",
+        "使用“检索词*”相当于前方一致试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 64,
+      "order": 110,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-111",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "提高查准率的方法包括( )。",
+      "options": [
+        "使用下位词",
+        "限定“篇名”字段",
+        "使用逻辑“OR",
+        "使用截词符",
+        "扩展检索词试题"
+      ],
+      "answerIndices": [
+        0,
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 65,
+      "order": 111,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-112",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在计算机检索中，布尔逻辑符有( )。",
+      "options": [
+        "AND",
+        "NEAR",
+        "IN",
+        "OR",
+        "NOT试题"
+      ],
+      "answerIndices": [
+        0,
+        3,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 66,
+      "order": 112,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-113",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在PubMed里面主题词途径检索肺肿瘤的诊断方面的文献，检索式为( )。",
+      "options": [
+        "lung cancer/diagnosis[MeSH]",
+        "lung cancer/diagnosis[MH]",
+        "lung cancer/diagnosis[TI]",
+        "lung cancer/diagnose[AB]",
+        "lung cancer/diagnosis[MeSH terms]试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 67,
+      "order": 113,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-114",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在SinoMed检索系统的《中国生物医学文献数据库》中的高级检索界面，可以对以下哪些条件进行限定( )。",
+      "options": [
+        "年代",
+        "文献类型",
+        "对象类型",
+        "性别",
+        "年龄试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 68,
+      "order": 114,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-115",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "PubMed支持的检索字段包括( )。‌",
+      "options": [
+        "[TIAB](标题/摘要)",
+        "[MH](主题词)",
+        "[LA](语种)",
+        "[PT](出版物类型)",
+        "[ISBN](国际标准书号)试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 69,
+      "order": 115,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-116",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "用CNKI专业检索贵州医科大学或昆明医科大学的作者发表的关键词为哮喘的论文，可以用以下哪些检索表达式( )。",
+      "options": [
+        "(AF%贵州医科大学 OR AF%昆明医科大学) AND KY=哮喘",
+        "AF%(’昆明医科大学’ OR ’贵州医科大学’) AND KY = ’哮喘’",
+        "AF%(昆明医科大学+贵州医科大学) AND KY=哮喘",
+        "AF%(’昆明医科大学’ AND ’贵州医科大学’) AND KY=’哮喘’",
+        "(AF%贵州医科大学 or AF%昆明医科大学) and KY=哮喘试题"
+      ],
+      "answerIndices": [
+        0,
+        2,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 70,
+      "order": 116,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-117",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "中国知网数据库中的检索结果页面，对文献检索结果的排序方式主要有( )。",
+      "options": [
+        "相关度",
+        "发表时间",
+        "被引",
+        "下载",
+        "综合试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 71,
+      "order": 117,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-118",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "Web of Science的核心功能包括( )。",
+      "options": [
+        "引文追踪",
+        "期刊影响因子查询",
+        "专利检索",
+        "文献计量分析",
+        "全文自动翻译试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 72,
+      "order": 118,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-119",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "发明专利说明书包括以下哪些内容?",
+      "options": [
+        "技术领域",
+        "技术背景",
+        "发明内容",
+        "具体实施方法",
+        "权利要求书试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 73,
+      "order": 119,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-120",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "专利类型按所有权分包括以下哪些( )。",
+      "options": [
+        "发明",
+        "技术方案",
+        "实用新型",
+        "外观设计",
+        "植物新品种试题"
+      ],
+      "answerIndices": [
+        0,
+        2,
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 74,
+      "order": 120,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-121",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "下列哪些字段属于专利检索中与日期相关的字段( )。",
+      "options": [
+        "申请日",
+        "公开日",
+        "申请号",
+        "IPC分类号",
+        "授权公告日试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 75,
+      "order": 121,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-122",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "国家知识产权局专利检索及分析系统中“热门工具”检索包括以下哪些( )。",
+      "options": [
+        "同族查询",
+        "法律状态查询",
+        "导航检索",
+        "分类号关联查询",
+        "药物检索试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        3
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 76,
+      "order": 122,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-123",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "以下属于三大中文数据库(CNKI、维普、万方)共同特点的是( )。‌",
+      "options": [
+        "支持布尔逻辑检索",
+        "提供PDF全文下载",
+        "免费开放所有资源",
+        "包含专利数据",
+        "支持二次检索试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 77,
+      "order": 123,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-124",
+      "courseId": "literature-search",
+      "kind": "multi",
+      "stem": "在百度搜索引擎中，用filetype语法可以实现指定文献类型的搜索，请问:用filetype语法可以搜索哪些格式的文档( )。",
+      "options": [
+        "xls",
+        "doc",
+        "pdf",
+        "mp4",
+        "ppt试题"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 78,
+      "order": 124,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-125",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "记录有知识的一切载体称为文献。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 79,
+      "order": 125,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-126",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "文献检索是科研工作的基础，是科技创新的重要保证。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 80,
+      "order": 126,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-127",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "EB/OL表示参考文献类型是网上电子公告。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 81,
+      "order": 127,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-128",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "“索书号”是识别图书的唯一标识。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 82,
+      "order": 128,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-129",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "综述属于二次文献。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 83,
+      "order": 129,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-130",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "学位论文属于一次文献。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 84,
+      "order": 130,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-131",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "查全率和查准率是评价检索效果最重要的两个指标。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 85,
+      "order": 131,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-132",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "进行论医学文写作时，每篇论文的关键词优先从MeSH中选取，中医药关键词优先从《中医药学主题词表》选取，关键词的数量一般以3-8个为宜。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 86,
+      "order": 132,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-133",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "现在检索用的较多的检索语言主要是关键词语言。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 87,
+      "order": 133,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-134",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "信息检索系统主要由硬件、软件和文献信息资源数据库构成。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 88,
+      "order": 134,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-135",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "PubMed数据库是一个在全球范围内免费使用的全文数据库。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 89,
+      "order": 135,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-136",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "中国生物医学文献服务系统(SinoMed)是全文型数据库。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 90,
+      "order": 136,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-137",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "某种期刊一被Web of Science核心合集收录，就会有影响因子。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 91,
+      "order": 137,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-138",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "多数搜索引擎支持特定文件类型检索，百度支持所有的文件类型，也就是说\"filetype:\"可以接任何文件后缀名。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 92,
+      "order": 138,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-139",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "国家知识产权局专利检索及分析系统可以进行药物方剂检索。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 93,
+      "order": 139,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-140",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "大为全球专利数据库是免费的专利检索数据库。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 94,
+      "order": 140,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-141",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "CNKI、维普、万方数据库支持将检索结果批量导出为EndNote格式 。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 95,
+      "order": 141,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-142",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "万方数据库默认使用空格表示逻辑“或”运算。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 96,
+      "order": 142,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-143",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "维普中文期刊数据库的分类导航包含“外文期刊”类别。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        1
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 97,
+      "order": 143,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    },
+    {
+      "id": "literature-144",
+      "courseId": "literature-search",
+      "kind": "judge",
+      "stem": "在PubMed数据库里面进行截词检索后，系统会关闭自动匹配功能。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answerIndices": [
+        0
+      ],
+      "section": "期末总复习题",
+      "sectionId": "literature-search::期末总复习题.csv",
+      "sourceFile": "期末总复习题.csv",
+      "rowNumber": 98,
+      "order": 144,
+      "analysis": "",
+      "wrong": false,
+      "answerEncoding": "chaoxing-charcode-minus-64"
+    }
+  ],
+  "progress": {}
+}
